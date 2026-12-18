@@ -1,0 +1,202 @@
+
+/* WE TRULY CARE - WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5ef;
+    color: #39483e;
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+header {
+    background-color: #dce6dc;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    font-size: 30px;
+    color: #405c49;
+    letter-spacing: 0.5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #39483e;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #829b83;
+}
+
+/* HOMEPAGE */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:
+        radial-gradient(circle at 90% 20%, #dce6dc 0%, transparent 30%),
+        linear-gradient(135deg, #edf1e9, #f8f5ef);
+}
+
+.hero h2 {
+    font-size: 36px;
+    line-height: 1.4;
+    color: #526e59;
+    max-width: 800px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background-color: #58745e;
+    color: white;
+    padding: 14px 32px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #405c49;
+    transform: translateY(-3px);
+}
+
+/* CONTENT SECTIONS */
+
+section:not(.hero) {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 45px 7%;
+    text-align: center;
+    background-color: #fffdf8;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.04);
+}
+
+section h2 {
+    color: #58745e;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #dce6dc;
+    text-align: center;
+    padding: 30px;
+    color: #405c49;
+    margin-top: 60px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section:not(.hero) {
+        margin: 25px 15px;
+        padding: 45px 7%;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+
+/* SERVICES SECTION */
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.service-box {
+    background-color: #f8f5ef;
+    padding: 30px;
+    border-radius: 14px;
+    flex: 1 1 220px;
+    max-width: 450px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.service-box h3 {
+    color: #526e59;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.service-box p {
+    font-size: 15px;
+    line-height: 1.7;
+}
