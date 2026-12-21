@@ -25,6 +25,9 @@
             We Truly Care is committed to creating a supportive
             environment where individuals and families can feel
             valued, encouraged, and understood.
+            <div class="collage">
+    
+       care-collage.png.         
         </p>
         <a href="#about" class="button">Learn More</a>
     </section>
@@ -98,7 +101,31 @@
 
     </div>
 </section>
+<section id="find-support">
+  <h2>Find the Support You Need</h2>
+  <p>Choose the type of support you are looking for, and we'll help you find a place to start.</p>
 
+  <label for="support-type">What kind of support are you looking for?</label>
+  <select id="support-type">
+    <option value="">Choose an option</option>
+    <option value="anxiety">Anxiety and Stress</option>
+    <option value="grief">Grief and Loss</option>
+    <option value="relationships">Relationships and Family</option>
+    <option value="parenting">Parenting Support</option>
+  </select>
+<label>
+  <input type="checkbox" id="support-confirm">
+  I understand this website provides general support information.
+</label>
+
+<button type="button" id="save-support">Save My Preference</button>
+
+<p id="category-feedback" aria-live="polite"></p>
+<p id="confirmation-feedback" aria-live="polite"></p>
+  <div id="support-results" aria-live="polite">
+    <p>Your suggested support resources will appear here.</p>
+  </div>
+</section>
 <section id="founder">
     <h2>Meet the Founder</h2>
 
@@ -130,6 +157,6 @@
     <footer>
         <p>&copy; 2026 We Truly Care. All Rights Reserved.</p>
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
